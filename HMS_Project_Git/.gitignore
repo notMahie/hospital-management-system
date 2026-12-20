@@ -1,0 +1,9 @@
+# Real database password lives here - never commit it
+app/config.php
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
